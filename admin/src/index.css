@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+
+.MuiBadge-badge {
+    background: rgb(101, 46, 18) !important ;
+}
+
+.logo{
+      font-family: "Pacifico", cursive;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  color: #78350f !important; /* Amber-900 */
+  transform: scale(0.6); /* Makes them smaller/more elegant */
+}
+
+.swiper-pagination-bullet-active {
+  background: #78350f !important;
+}
+
+/* Ensure the dashboard main content area has the correct contrast */
+.main-content {
+  background: #f1f1f1; /* Light gray background to pop white cards [41:42] */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Custom Chip Styling for Sub-Categories [33:52] */
+.MuiChip-root.MuiChip-colorPrimary {
+  background-color: #78350f !important; /* Amber-900 */
+  font-weight: 600;
+  border-radius: 8px;
+}
