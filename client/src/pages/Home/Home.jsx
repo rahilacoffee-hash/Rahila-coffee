@@ -11,6 +11,7 @@ import ProductSlider from "../../components/product/ProductSlider";
 import BlogCard from "../../components/Blog/Post";
 import Footer from "../../components/Footer/Footer";
 import CoffeeStories from "../Stories/CoffeeStories";
+import ProductItems from "../../components/product/ProductItems";
 
 const Home = () => {
   const [value, setValue] = React.useState(0);
@@ -93,7 +94,7 @@ const Home = () => {
             </div>
           </div>
 
-          <ProductSlider items={6} />
+          <ProductItems/>
         </div>
       </section>
       {/* Ads banner */}
@@ -145,12 +146,6 @@ const Home = () => {
         
      
 
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
-      <br />
     </>
   );
 };
